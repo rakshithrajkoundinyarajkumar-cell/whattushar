@@ -38,11 +38,7 @@ pipeline {
 
     post {
         success {
-            echo "Pipeline succeeded! Image ${env.REGISTRY}/${env.IMAGE_NAME}:${env.BUILD_NUMBER} is available in the registry."
-        }
-
-        failure {
-            echo "Pipeline failed. Check Console Output."
+            echo "Pipeline succeeded!"
         }
     }
 }
